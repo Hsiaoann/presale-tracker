@@ -3146,7 +3146,7 @@
     "url": "https://newhouse.housefun.com.tw/building/938873820"
   },
   "73e22342eb0ba7a2": {
-    "address": "新北市永和區永和路一段",
+    "address": "新北市永和區永和路一段43號",
     "city": "新北市",
     "first_seen": "2026-10-22",
     "name": "冠輝永萃",
@@ -3154,7 +3154,7 @@
     "region": "永和區",
     "rooms": "",
     "source": "housefun",
-    "status": "未標示",
+    "status": "預售屋",
     "uid": "73e22342eb0ba7a2",
     "url": "https://newhouse.housefun.com.tw/building/185752999"
   },
@@ -4779,7 +4779,7 @@
     "region": "中和區",
     "rooms": "",
     "source": "housefun",
-    "status": "預售屋",
+    "status": "未標示",
     "uid": "ae7654f73064e3bc",
     "url": "https://newhouse.housefun.com.tw/building/247884049"
   },
