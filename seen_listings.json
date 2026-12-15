@@ -1897,6 +1897,19 @@
     "uid": "3c2e415a1197ee62",
     "url": "https://newhouse.housefun.com.tw/building/207816373"
   },
+  "3c5f62f58e21ca77": {
+    "address": "新北市三重區仁義街79巷",
+    "city": "新北市",
+    "first_seen": "2026-12-16",
+    "name": "甲山林星河帝寶",
+    "price": "售價未定",
+    "region": "三重區",
+    "rooms": "",
+    "source": "housefun",
+    "status": "預售屋",
+    "uid": "3c5f62f58e21ca77",
+    "url": "https://newhouse.housefun.com.tw/building/299659298"
+  },
   "3c86c76e9f19ff37": {
     "address": "新北市汐止區康寧街",
     "city": "新北市",
@@ -2949,6 +2962,19 @@
     "status": "預售屋",
     "uid": "6c4ab5b6763c8408",
     "url": "https://newhouse.housefun.com.tw/building/1352472128"
+  },
+  "6c62f5ceb11f4883": {
+    "address": "新北市永和區秀北街、環河東路四段",
+    "city": "新北市",
+    "first_seen": "2026-12-16",
+    "name": "茂德詠河",
+    "price": "售價未定",
+    "region": "永和區",
+    "rooms": "",
+    "source": "housefun",
+    "status": "未標示",
+    "uid": "6c62f5ceb11f4883",
+    "url": "https://newhouse.housefun.com.tw/building/741592968"
   },
   "6cd2ce99a38b4643": {
     "address": "新北市淡水區淡金路、中正東路一段交叉口",
