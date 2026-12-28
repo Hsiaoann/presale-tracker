@@ -5837,17 +5837,17 @@
     "url": "https://newhouse.housefun.com.tw/building/821149097"
   },
   "d21288bcbfc53d4a": {
-    "address": "",
+    "address": "新北市蘆洲區九芎街104號旁",
     "city": "新北市",
     "first_seen": "2026-07-11",
     "name": "鴻悅玖馥",
-    "price": "萬元/坪",
+    "price": "萬/戶",
     "region": "蘆洲區",
     "rooms": "",
-    "source": "rakuya",
-    "status": "預售屋",
+    "source": "housefun",
+    "status": "未標示",
     "uid": "d21288bcbfc53d4a",
-    "url": "https://www.rakuya.com.tw/nc_item/info?ehid=068afc0016133b"
+    "url": "https://newhouse.housefun.com.tw/building/1904780258"
   },
   "d2d6994d75035cbc": {
     "address": "桃園市大園區五青路63巷257號旁",
@@ -6875,6 +6875,19 @@
     "status": "預售屋",
     "uid": "fbc4abd207d72dcc",
     "url": "https://www.rakuya.com.tw/nc_item/info?ehid=0cc96e00145817"
+  },
+  "fbfe6601ce011c74": {
+    "address": "新北市樹林區柑園街一段75號旁",
+    "city": "新北市",
+    "first_seen": "2026-12-28",
+    "name": "荷蘊八期 荷蘊 煦",
+    "price": "萬/戶",
+    "region": "樹林區",
+    "rooms": "",
+    "source": "housefun",
+    "status": "未標示",
+    "uid": "fbfe6601ce011c74",
+    "url": "https://newhouse.housefun.com.tw/building/1208079570"
   },
   "fc73409c548e6de5": {
     "address": "新北市板橋區環河西路四段、大漢街",
